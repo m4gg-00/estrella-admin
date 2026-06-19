@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #018EC8;
+  --color-primary-light: #54A8CE;
+  --color-accent: #F16604;
+  --color-accent-soft: #F0AA80;
+  --color-bg-warm: #F4F0E7;
+  --color-text-gray: #2F3A40;
+  --color-soft-gray: #E8E2D8;
+
+  --font-sans: "DM Sans", "Outfit", system-ui, sans-serif;
+  --font-display: "Cormorant Garamond", serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg-warm);
+    color: var(--color-text-gray);
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, .display-title, .module-title, .modal-title {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  button, input, select, textarea, table, .sidebar, .badge, .card, label {
+    font-family: var(--font-sans);
+  }
+}
